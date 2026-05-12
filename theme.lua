@@ -8,8 +8,8 @@ return {
 	name = "keeb",
 	sound_maps = {
 		{
-			auto_command = "InsertCharPre",
-			key_map = { mode = "i", key_chord = "<BS>" },
+			autocommand = "InsertCharPre",
+			keymap = { mode = "i", keychord = "<BS>" },
 			sounds = keys
 		}
 	}
